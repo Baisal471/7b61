@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Наш Класс — История и Люди</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@300;400&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+
+    body {
+        background-color: #000;
+        color: #f5f5f7;
+        overflow-x: hidden;
+        transition: background 0.6s, color 0.6s;
+    }
+
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(20, 20, 20, 0.7);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        padding: 15px 60px;
+        z-index: 1000;
+    }
+
+    header h1 {
+        font-weight: 300;
+        letter-spacing: 0.5px;
+        color: #f5f5f7;
+    }
+
+    nav a {
+        color: #f5f5f7;
+        margin-left: 25px;
+        text-decoration: none;
+        font-weight: 300;
+        transition: color 0.3s;
+        font-size: 17px;
+    }
+
+    nav a:hover {
+        color: #0071e3;
+    }
+
+    section {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 120px 20px 60px;
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    section.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    h2 {
+        font-weight: 300;
+        font-size: 42px;
+        margin-bottom: 20px;
+        letter-spacing: 0.5px;
+    }
+
+    p {
+        max-width: 700px;
+        line-height: 1.7;
+        color: #ccc;
+        font-size: 18px;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 16px;
+        padding: 20px;
+        margin: 10px;
+        width: 260px;
+        transition: 0.4s;
+        cursor: pointer;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    .grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 40px;
+        color: #777;
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    @media (max-width: 600px) {
+        header {
+            flex-direction: column;
+            padding: 10px 20px;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        .card {
+            width: 90%;
+        }
+    }
+</style>
+</head>
+<body>
+    <header>
+        <h1> 61kg/Bshniki
+        <nav>
+            <a href="#uch" onclick="showSection('uch')">Ученики</a>
+            <a href="#uchit" onclick="showSection('uchit')">Учителя</a>
+            <a href="#hist" onclick="showSection('hist')">История</a>
+            <a href="#leg" onclick="showSection('leg')">Легенды</a>
+            <a href="#dev" onclick="showSection('dev')">Разработчики</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="uch" class="active">
+            <h2>Наши Ученики</h2>
+            <div class="grid">
+                <div class="card">Арсен Абдикаримов</div>
+                <div class="card">Арзу Абдилманапова
+                <div class="card">Нагима Абдурашидова</div>
+                <div class="card">Абдыжапаров Алиярбек</div>
+                <div class="card">Абдысаков Алымбек</div>
+                <div class="card">Адыранов Эрик</div>
+                <div class="card">Акылбеков Алибек</div>
+                <div class="card">Алимова Айкокул</div>
+                <div class="card">Алмазова Айлин</div>
+                <div class="card">Аманалиев Илгиз</div>
+                <div class="card">Аманов Эрхан</div>
+                <div class="card">Анарбаева Татына</div>
+                <div class="card">Асанбеков Арсен</div>
+                <div class="card">Байдолетов Байсал</div>
+                <div class="card">Бектуров Акбар</div>
+                <div class="card">Джагусаева Арина</div>
+                <div class="card">Дуйшоев Амирхан</div>
+                <div class="card">Евгеньева Владислава</div>
+                <div class="card">Жалилова Маиза</div>
+                <div class="card">Жантороев Баймырза</div>
+                <div class="card">Жекшенова Нурайым</div>
+                <div class="card">Жумаев Амирхан</div>
+                <div class="card">Ильясова Алия</div>
+                <div class="card">Иминов Санжар</div>
+                <div class="card">Исаева Канышай</div>
+                <div class="card">Исмазова Алина
+                <div class="card">Кадыров Алим</div>
+                <div class="card">Калиев Ильяс</div>
+                <div class="card">Канкелов Бахтияр</div>
+                <div class="card">Конушбаев Айдар</div>
+                <div class="card">Кубанычбеков Изат</div>
+                <div class="card">Курманалиева Аяна</div>
+                <div class="card">Кушбаков Исан</div>
+                <div class="card">Мамашарипов Бабур</div>
+                <div class="card">Мамбетов Байхан</div>
+                <div class="card">Мамбетова Айдай</div>
+                <div class="card">Марленбеков Залкар</div>
+                <div class="card">Муратов Бакай</div>
+                <div class="card">Рахматтыло уулу Алибек</div>
+                <div class="card">Эльбекова Алина</div>
+                <div class="card">Эшимбекова Касиет</div>
+            </div>
+        </section>
+
+        <section id="uchit">
+            <h2>Наши Учителя</h2>
+            <p>Те, кто направляют нас и вдохновляют каждый день:</p>
+            <div class="grid">
+                <div class="card">Ирина Иновна - кл. руководитель</div>
+                <div class="card">Айнура Кудайбергеновна - учитель Алгебры и Геометрии</div>
+                <div class="card">Агай (Алинур) уже ушёл.</div>
+                <div class="card"> </div>
+                <div class="card">Санавар Матазимовна-физика  </div>
+                <div class="card">Виктория Генадьевна-инфо она уже ушла </div>
+                <div class="card">Дарья Викторовна-физ ра уже ушла </div>
+                <div class="card"> </div>
+                <div class="card">Зинаида Васильевна-история и ЧИО  </div>
+                <div class="card">Гульжан Турлалиевна-английский </div>
+            </div>
+        </section>
+
+        <section id="hist">
+            <h2>История Класса</h2>
+            <p>Наш класс был создан в 2023 году. За это время мы прошли путь от шумных детей до команды, где каждый поддерживает другого.  
+            Мы участвовали в олимпиадах, конкурсах, спортивных соревнованиях и создали множество незабываемых воспоминаний. НО Ашники хуже нас. Также хочу передать огромное спасибо спонсором сайта. Наш класс был незабываемым. От простых разговоров до крепкой дружбы. Знаю я многим не нравлюсь, буду честным, есть тоже кто мне не нравиться. Но помните когда мы вместе, нас сложнее сломать. И помним всех кто ушёл, а это Тигран, Искендер.</p>
+        </section>
+
+        <section id="leg">
+            <h2>Легенды Класса</h2>
+            <p>Здесь живут истории, которые никогда не забудутся.  
+            От шуток на уроках до громких побед — всё это делает наш класс легендарным.</p>
+            <div class="grid">
+                <div class="card">Байсал — создатель сайта и главный программист</div>
+                <div class="card">Ильяс — мозг всех олимпиад</div>
+                <div class="card">Арсен Абдикаримов - лучший 18+</div>
+                <div class="card">Арина — художница нашего класса, может и могла помочь и сайт бы был красочнее, но жмот.</div>
+                <div class="card">Айлин - одна из самых лучших учеников нашего класса</div>
+                <div class="card">Нагима - всегда пытаеться столкнуть Байсала</div>
+                <div class="card">Татына - одна из самых непредсказуемых</div>
+                <div class="card">ТИГРАН - самый лучший педофил за всю историю класса</div>
+                <div class="card">Ильгиз - большой вклад в сайт. Один из самых лучших парней в классе. Почему его никто из девочек не хочет? Он свободный.</div>
+                <div class="card">Акбар — душа всех невероятных историй</div>
+                <div class="card">Бакай - все думают то что он двоечник, но не забывайте, он лучший чел на 3 ряде на последней парте(там больше никого из мальчиков нет)</div>
+                <div class="card">Влада - может сказать неожиданное. У меня из за неё психика сломалась</div>
+                <div class="card">Аяна - да может она не ожидала но она внесла вклад в сайт, знаете как? Я сам ХЗ, ну что бы не обиделась. Аяна не обижайся</div>
+                <div class="card">Нурайым — огромный вклад в историю, внесена как почётный разработчик сайта.</div>
+                <div class="card"></div>
+                <div class="card">Байхан - лучший физик в классе, всё ещё в своём прайме.</div>
+
+            </div>
+        </section>
+
+        <section id="dev">
+            <h2>Разработчики</h2>
+            <p>Этот сайт создан с любовью учениками нашего класса.  
+            Главный разработчик — <b>Байсал Байдолетов</b>.</p>
+            <p>Этот сайт создан с любовью учениками нашего класса.  
+            Информация про учителей — <b>Аманалиев Илгиз</b>.</p>
+            <p>Этот сайт создан с любовью учениками нашего класса.  
+            Главный администратор — <b>Жалилова Маиза</b>.</p>
+            <p>Этот сайт создан с любовью учениками нашего класса.  
+            Информация про учителей — <b>Жекшенова Нурайым</b>.</p>
+            <p>Этот сайт создан с любовью учениками нашего класса.  
+            Музыка— <b>IM STILL STANDING</b>.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2025 Наш Класс. Сделано с любовью и вдохновением.
+    </footer>
+
+<script>
+    function showSection(id) {
+        document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+</body>
+</html>
